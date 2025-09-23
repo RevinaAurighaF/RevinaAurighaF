@@ -1,8 +1,9 @@
 # 👋 Hai, Welcome to my GitHub!
 
-🌱 Still learning coding & web development
-💻 Focused on Web Development | Backend | Open Source Enthusiast
-🚀 Passionate about exploring & sharing
+🌱 Still learning coding & web development  
+💻 Focused on Web Development | Backend | Open Source Enthusiast  
+🚀 Passionate about exploring & sharing  
+
 <p align="center">
   <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="350">
 </p>
